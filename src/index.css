@@ -1,0 +1,7 @@
+body { margin: 0; font-family: sans-serif; background: #eef2f7; color: #14213d; } 
+#root { max-width: 600px; margin: auto; padding: 24px; } 
+h1 { text-align: center; color: #2447d5; } 
+button { background: #2447d5; color: white; border: none; border-radius: 8px; padding: 10px 20px; margin: 4px; cursor: pointer; } 
+#root div div { background: white; border-radius: 12px; padding: 16px 20px; margin: 16px 0; } 
+input { margin-right: 8px; } 
+#root { text-align: center; } 
